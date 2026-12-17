@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="520" height="140" fill="none" role="img" aria-label="ГРАФЕМА, Kinetic Type Studio">
+  <!-- Знак -->
+  <g transform="translate(65 70) rotate(45) scale(0.92)" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M -34 34 V -34 H 18" stroke="#F1F1EF"/>
+    <path d="M -18 34 H 34 V -18" stroke="#F1F1EF"/>
+    <path d="M -18 18 V -18 H 18 V 18 H 0" stroke="#FF6E42"/>
+  </g>
+
+  <!-- ГРАФЕМА: единая высота прописных 22..78, толщина штриха 10, заполненные контуры -->
+  <g transform="translate(134 0)" fill="#F1F1EF" fill-rule="evenodd">
+    <!-- Г (0..36) -->
+    <path d="M 0,22 H 36 V 32 H 10 V 78 H 0 Z"/>
+    <!-- Р (49..89) -->
+    <path d="M 49,22 H 73 A 16,16 0 0 1 73,54 H 59 V 78 H 49 Z M 59,32 V 44 H 73 A 6,6 0 0 0 73,32 Z"/>
+    <!-- А (101..145) -->
+    <path d="M 118,22 H 128 L 145,78 H 134.5 L 131,66 H 115 L 111.5,78 H 101 Z M 117.2,57 H 128.8 L 123,37.5 Z"/>
+    <!-- Ф (156..202): симметричный овал вокруг стойки -->
+    <path d="M 174,22 H 184 V 28 A 18,22 0 0 1 184,72 V 78 H 174 V 72 A 18,22 0 0 0 174,28 Z M 174,38 A 8,12 0 0 0 174,62 Z M 184,38 A 8,12 0 0 1 184,62 Z"/>
+    <!-- Е (216..252) -->
+    <path d="M 216,22 H 252 V 32 H 226 V 45 H 246 V 55 H 226 V 68 H 252 V 78 H 216 Z"/>
+    <!-- М (265..315) -->
+    <path d="M 265,22 H 285 L 290,47 L 295,22 H 315 V 78 H 304.5 V 43 L 294.5,68 H 285.5 L 275.5,43 V 78 H 265 Z"/>
+    <!-- А (326..370) -->
+    <path d="M 343,22 H 353 L 370,78 H 359.5 L 356,66 H 340 L 336.5,78 H 326 Z M 342.2,57 H 353.8 L 348,37.5 Z"/>
+  </g>
+
+  <!-- KINETIC TYPE STUDIO: принудительное выравнивание по ширине ГРАФЕМА (370px) -->
+  <text x="134" y="112"
+        textLength="370" lengthAdjust="spacing"
+        font-family="'IBM Plex Mono', 'Consolas', 'Courier New', monospace"
+        font-size="15.5" font-weight="600" letter-spacing="4"
+        fill="#D8D8D4">KINETIC TYPE STUDIO</text>
+</svg>

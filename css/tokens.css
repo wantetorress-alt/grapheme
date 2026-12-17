@@ -1,0 +1,67 @@
+:root {
+  --bg: #111214;
+  --bg-2: #14161a;
+  --surface: #1a1c20;
+  --surface-2: #212428;
+  --surface-3: #2a2e33;
+  --border: #2c3036;
+  --border-strong: #464c54;
+  --text: #f1f1ef;
+  --text-2: #b6bac0;
+  --muted: #83888f;
+  --accent: #ff6e42;
+  --accent-ink: #141210;
+  --accent-soft: rgba(255, 110, 66, 0.16);
+  --warn: #ffd166;
+  --danger: #ff6b6b;
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --noise-opacity: 0.04;
+
+  --font-display: 'Unbounded', 'IBM Plex Sans', system-ui, sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-1: 140ms;
+  --dur-2: 220ms;
+  --dur-3: 400ms;
+  --dur-4: 700ms;
+
+  --preview-size: 48px;
+  --preview-tracking: 0em;
+}
+
+[data-theme="light"] {
+  --bg: #e9e9e6;
+  --bg-2: #f1f1ee;
+  --surface: #f4f4f2;
+  --surface-2: #ffffff;
+  --surface-3: #e2e2de;
+  --border: #c8c8c4;
+  --border-strong: #9a9a95;
+  --text: #141517;
+  --text-2: #3a3d42;
+  --muted: #52565c;
+  --accent: #c43a14;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(196, 58, 20, 0.12);
+  --warn: #b88100;
+  --danger: #a82020;
+  --grid-line: rgba(20, 21, 23, 0.05);
+  --noise-opacity: 0.06;
+}

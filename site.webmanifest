@@ -1,0 +1,25 @@
+{
+  "name": "ГРАФЕМА: кинетическая типографика",
+  "short_name": "ГРАФЕМА",
+  "description": "Стенд подбора шрифтов и кинетических анимаций текста с экспортом CSS.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#111214",
+  "theme_color": "#111214",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/logo-mark.svg",
+      "sizes": "120x120",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

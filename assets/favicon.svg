@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ГРАФЕМА">
+  <rect width="64" height="64" rx="12" fill="#111214"/>
+  <g transform="translate(32 32) rotate(45) scale(0.37)" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter" fill="none">
+    <path d="M -34 34 V -34 H 18" stroke="#F1F1EF"/>
+    <path d="M -18 34 H 34 V -18" stroke="#F1F1EF"/>
+    <path d="M -18 18 V -18 H 18 V 18 H 0" stroke="#FF6E42"/>
+  </g>
+</svg>
